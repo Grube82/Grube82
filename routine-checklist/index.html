@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toddler routine checklist</title>
+  <link rel="stylesheet" href="print.css">
+  <style>
+    body {
+      background: #f3f1ec;
+      padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    h1 {
+      font-family: Fredoka, Nunito, sans-serif;
+      margin: 0 0 8px;
+      font-size: 32px;
+    }
+    .lead { font-size: 16px; line-height: 1.45; max-width: 64ch; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 28px;
+    }
+    .actions a, .actions button {
+      appearance: none;
+      border: 2px solid #111;
+      background: #fff;
+      color: #111;
+      font: 700 15px Nunito, sans-serif;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .sheet {
+      background: #fff;
+      border: 1px solid #ccc;
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
+      margin: 0 auto 28px;
+      overflow: auto;
+    }
+    .sheet h2 {
+      margin: 0;
+      padding: 10px 14px;
+      font: 700 16px Nunito, sans-serif;
+      border-bottom: 1px solid #ddd;
+      background: #fafafa;
+    }
+    iframe { border: 0; display: block; background: #fff; }
+    .a5 { width: 148mm; height: 210mm; }
+    .a4 { width: 210mm; height: 297mm; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Toddler routine checklist</h1>
+    <p class="lead">Black-and-white printables for a 3-year-old. Each A5 board has 6 rows and 2 columns: a wide task box beside a star box. Colour the pictures, cut out the cards, and stick them on the blanks.</p>
+    <div class="actions">
+      <a href="print.html">Open print sheets</a>
+      <a href="toddler-routine-checklist.pdf">Download PDF</a>
+      <button type="button" onclick="const w = window.open('print.html', '_blank'); w.addEventListener('load', () => w.print());">Print</button>
+    </div>
+    <p class="lead">Print at 100% / actual size. Use A5 paper for the morning and evening blanks, and A4 for the tasks and stars. A simple split is morning: wash face, brush teeth, brush hair, get dressed, eat breakfast, pack backpack. Evening: bath / shower, pyjamas on, brush teeth, prayer, milk, fold pyjamas.</p>
+
+    <div class="sheet">
+      <h2>Morning routine — A5 blank</h2>
+      <iframe class="a5" src="print.html#morning" title="Morning routine blank"></iframe>
+    </div>
+    <div class="sheet">
+      <h2>Evening routine — A5 blank</h2>
+      <iframe class="a5" src="print.html#evening" title="Evening routine blank"></iframe>
+    </div>
+    <div class="sheet">
+      <h2>Tasks and stars — cut-out sheet</h2>
+      <iframe class="a4" src="print.html#cards" title="Task cards and stars"></iframe>
+    </div>
+  </div>
+</body>
+</html>
